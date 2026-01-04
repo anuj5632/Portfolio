@@ -25,7 +25,7 @@ const projects = [
     category: 'AI/ML',
     icon: Video,
     color: 'from-violet-500 to-purple-600',
-    github: 'https://github.com/anujchandrakar/text-to-video',
+    github: 'https://github.com/anuj5632/text-to-video',
     live: null,
     featured: true,
     highlights: [
@@ -45,7 +45,7 @@ const projects = [
     category: 'Backend',
     icon: LinkIcon,
     color: 'from-blue-500 to-cyan-500',
-    github: 'https://github.com/anujchandrakar/url-shortener',
+    github: 'https://github.com/anuj5632/url-shortener',
     live: null,
     featured: true,
     highlights: [
@@ -65,7 +65,7 @@ const projects = [
     category: 'AI/ML',
     icon: Activity,
     color: 'from-emerald-500 to-teal-500',
-    github: 'https://github.com/anujchandrakar/breast-cancer-prediction',
+    github: 'https://github.com/anuj5632/breast-cancer-prediction',
     live: null,
     featured: true,
     highlights: [
@@ -230,7 +230,7 @@ export function Projects() {
         <FadeIn delay={0.3}>
           <div className="text-center mt-12">
             <motion.a
-              href="https://github.com/anujchandrakar"
+              href="https://github.com/anuj5632"
               target="_blank"
               rel="noopener noreferrer"
               whileHover={{ scale: 1.05 }}

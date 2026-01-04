@@ -15,9 +15,9 @@ const navItems = [
 ]
 
 const socialLinks = [
-  { name: 'GitHub', href: 'https://github.com/anujchandrakar', icon: Github },
-  { name: 'LinkedIn', href: 'https://linkedin.com/in/anujchandrakar', icon: Linkedin },
-  { name: 'Email', href: 'mailto:anuj@example.com', icon: Mail },
+  { name: 'GitHub', href: 'https://github.com/anuj5632', icon: Github },
+  { name: 'LinkedIn', href: 'https://www.linkedin.com/in/anuj-chandrakar-a070182a1', icon: Linkedin },
+  { name: 'Email', href: 'mailto:anuj.chandrakar99@gmail.com', icon: Mail },
 ]
 
 export function Navbar() {

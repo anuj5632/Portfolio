@@ -90,7 +90,7 @@ export function Hero() {
               Let's Work Together
             </Link>
             <a
-              href="https://github.com/anujchandrakar"
+              href="https://github.com/anuj5632"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-secondary group"

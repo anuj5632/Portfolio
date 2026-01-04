@@ -31,8 +31,8 @@ const contactInfo = [
   {
     icon: Mail,
     label: 'Email',
-    value: 'anuj.chandrakar99@gmailcom',
-    href: 'mailto:anuj.chandrakar99@gmailcom',
+    value: 'anuj.chandrakar99@gmail.com',
+    href: 'mailto:anuj.chandrakar99@gmail.com',
   },
   {
     icon: MapPin,
@@ -43,8 +43,8 @@ const contactInfo = [
 ]
 
 const socialLinks = [
-  { name: 'GitHub', href: 'https://github.com/anujchandrakar', icon: Github },
-  { name: 'LinkedIn', href: 'https://linkedin.com/in/anujchandrakar', icon: Linkedin },
+  { name: 'GitHub', href: 'https://github.com/anuj5632', icon: Github },
+  { name: 'LinkedIn', href: 'https://www.linkedin.com/in/anuj-chandrakar-a070182a1', icon: Linkedin },
   { name: 'Twitter', href: 'https://twitter.com/anujchandrakar', icon: Twitter },
 ]
 
