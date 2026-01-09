@@ -57,23 +57,27 @@ const projects = [
   },
   {
     id: 3,
-    title: 'Breast Cancer Prediction System',
-    description: 'A machine learning classification system for breast cancer diagnosis using Scikit-learn. Implements the complete ML lifecycle including data preprocessing, model training, evaluation, and comprehensive metrics analysis.',
-    longDescription: 'This project applies machine learning to healthcare, building a robust classification model with thorough feature engineering, cross-validation, and performance optimization.',
+    title: 'MedIntel',
+    description: 'MedIntel is an AI-driven hospital intelligence platform that uses a multi-agent architecture to predict patient inflow, optimize staff scheduling, manage medical supplies, detect potential outbreaks early, and provide real-time decision dashboards using data-driven insights..',
+    longDescription: 'This project leverages machine learning for healthcare intelligence by developing a robust predictive model with advanced feature engineering, cross-validation, and optimized performance for real-world decision support.',
     image: '/projects/cancer-prediction.jpg',
-    tags: ['Python', 'Scikit-learn', 'Pandas', 'NumPy', 'Matplotlib', 'ML Pipeline'],
+    tags: ['Python', 'Machine Learning', 'Scikit-learn', 'Pandas', 'NumPy', 
+ 'FastAPI', 'AI Agents', 'Predictive Analytics', 
+ 'Healthcare AI', 'ML Pipeline']
+,
     category: 'AI/ML',
     icon: Activity,
     color: 'from-emerald-500 to-teal-500',
-    github: 'https://github.com/anuj5632/breast-cancer-prediction',
+    github: 'https://github.com/Ani-ket-c/MedIntelHackathon',
     live: null,
     featured: true,
     highlights: [
-      'Complete ML lifecycle',
-      'Feature engineering',
-      'Model evaluation metrics',
-      'Healthcare application'
-    ]
+  'End-to-end ML lifecycle',
+  'Advanced feature engineering',
+  'Robust model evaluation & validation',
+  'AI-driven healthcare decision support'
+]
+
   },
 ]
 

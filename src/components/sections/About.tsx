@@ -52,7 +52,7 @@ export function About() {
               <FadeIn delay={0.2}>
                 <div className="space-y-4 text-lg text-muted-foreground">
                   <p>
-                    I'm a Machine Learning Engineer and Full-Stack Developer passionate about 
+                    I&apos;m a Machine Learning Engineer and Full-Stack Developer passionate about 
                     building AI-powered applications that create real impact. My journey spans 
                     from training deep learning models to crafting intuitive user interfaces.
                   </p>

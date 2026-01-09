@@ -49,7 +49,7 @@ export function Hero() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-tight mb-6"
           >
-            <span className="text-foreground">Hi, I'm </span>
+            <span className="text-foreground">Hi, I&apos;m </span>
             <span className="gradient-text">Anuj Chandrakar</span>
           </motion.h1>
 
@@ -87,7 +87,7 @@ export function Hero() {
           >
             <Link href="#contact" className="btn-primary group">
               <Sparkles className="w-5 h-5 transition-transform group-hover:rotate-12" />
-              Let's Work Together
+              Let&apos;s Work Together
             </Link>
             <a
               href="https://github.com/anuj5632"

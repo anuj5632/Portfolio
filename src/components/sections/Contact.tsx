@@ -100,10 +100,10 @@ export function Contact() {
           <FadeIn delay={0.1} className="lg:col-span-2">
             <div className="space-y-8">
               <div>
-                <h3 className="text-xl font-semibold mb-4">Let's connect</h3>
+                <h3 className="text-xl font-semibold mb-4">Let&apos;s connect</h3>
                 <p className="text-muted-foreground">
-                  I'm currently open to AI/ML internships, full-time roles, and exciting startup 
-                  opportunities. Whether you have a question or just want to say hi, I'll try my 
+                  I&apos;m currently open to AI/ML internships, full-time roles, and exciting startup 
+                  opportunities. Whether you have a question or just want to say hi, I&apos;ll try my 
                   best to get back to you!
                 </p>
               </div>

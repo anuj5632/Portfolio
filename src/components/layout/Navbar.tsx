@@ -90,7 +90,7 @@ export function Navbar() {
               href="#contact"
               className="btn-primary text-sm"
             >
-              Let's Talk
+              Let&apos;s Talk
             </Link>
           </div>
 
@@ -159,7 +159,7 @@ export function Navbar() {
                   onClick={() => setIsMobileMenuOpen(false)}
                   className="btn-primary w-full text-center"
                 >
-                  Let's Talk
+                  Let&apos;s Talk
                 </Link>
               </div>
             </div>
